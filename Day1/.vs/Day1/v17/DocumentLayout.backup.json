@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\ITI\\WebApi\\Day1\\project\\Day1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{47135A14-61BB-49A1-A6BF-BC7D51971AAB}|Day1\\Day1.csproj|e:\\iti\\webapi\\day1\\project\\day1\\day1\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47135A14-61BB-49A1-A6BF-BC7D51971AAB}|Day1\\Day1.csproj|solutionrelative:day1\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47135A14-61BB-49A1-A6BF-BC7D51971AAB}|Day1\\Day1.csproj|e:\\iti\\webapi\\day1\\project\\day1\\day1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47135A14-61BB-49A1-A6BF-BC7D51971AAB}|Day1\\Day1.csproj|solutionrelative:day1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47135A14-61BB-49A1-A6BF-BC7D51971AAB}|Day1\\Day1.csproj|e:\\iti\\webapi\\day1\\project\\day1\\day1\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47135A14-61BB-49A1-A6BF-BC7D51971AAB}|Day1\\Day1.csproj|solutionrelative:day1\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47135A14-61BB-49A1-A6BF-BC7D51971AAB}|Day1\\Day1.csproj|e:\\iti\\webapi\\day1\\project\\day1\\day1\\models\\iticontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47135A14-61BB-49A1-A6BF-BC7D51971AAB}|Day1\\Day1.csproj|solutionrelative:day1\\models\\iticontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47135A14-61BB-49A1-A6BF-BC7D51971AAB}|Day1\\Day1.csproj|e:\\iti\\webapi\\day1\\project\\day1\\day1\\models\\sd_course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47135A14-61BB-49A1-A6BF-BC7D51971AAB}|Day1\\Day1.csproj|solutionrelative:day1\\models\\sd_course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47135A14-61BB-49A1-A6BF-BC7D51971AAB}|Day1\\Day1.csproj|e:\\iti\\webapi\\day1\\project\\day1\\day1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{47135A14-61BB-49A1-A6BF-BC7D51971AAB}|Day1\\Day1.csproj|solutionrelative:day1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47135A14-61BB-49A1-A6BF-BC7D51971AAB}|Day1\\Day1.csproj|e:\\iti\\webapi\\day1\\project\\day1\\day1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{47135A14-61BB-49A1-A6BF-BC7D51971AAB}|Day1\\Day1.csproj|solutionrelative:day1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "E:\\ITI\\WebApi\\Day1\\project\\Day1\\Day1\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "Day1\\Controllers\\CourseController.cs",
+              "ToolTip": "E:\\ITI\\WebApi\\Day1\\project\\Day1\\Day1\\Controllers\\CourseController.cs*",
+              "RelativeToolTip": "Day1\\Controllers\\CourseController.cs*",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAAGUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T22:24:22.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SD_course.cs",
+              "DocumentMoniker": "E:\\ITI\\WebApi\\Day1\\project\\Day1\\Day1\\Models\\SD_course.cs",
+              "RelativeDocumentMoniker": "Day1\\Models\\SD_course.cs",
+              "ToolTip": "E:\\ITI\\WebApi\\Day1\\project\\Day1\\Day1\\Models\\SD_course.cs",
+              "RelativeToolTip": "Day1\\Models\\SD_course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T22:20:38.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\ITI\\WebApi\\Day1\\project\\Day1\\Day1\\appsettings.json",
+              "RelativeDocumentMoniker": "Day1\\appsettings.json",
+              "ToolTip": "E:\\ITI\\WebApi\\Day1\\project\\Day1\\Day1\\appsettings.json",
+              "RelativeToolTip": "Day1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-14T22:17:27.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ITIContext.cs",
+              "DocumentMoniker": "E:\\ITI\\WebApi\\Day1\\project\\Day1\\Day1\\Models\\ITIContext.cs",
+              "RelativeDocumentMoniker": "Day1\\Models\\ITIContext.cs",
+              "ToolTip": "E:\\ITI\\WebApi\\Day1\\project\\Day1\\Day1\\Models\\ITIContext.cs",
+              "RelativeToolTip": "Day1\\Models\\ITIContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T22:16:59.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\ITI\\WebApi\\Day1\\project\\Day1\\Day1\\Program.cs",
+              "RelativeDocumentMoniker": "Day1\\Program.cs",
+              "ToolTip": "E:\\ITI\\WebApi\\Day1\\project\\Day1\\Day1\\Program.cs",
+              "RelativeToolTip": "Day1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T21:42:50.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TestController.cs",
+              "DocumentMoniker": "E:\\ITI\\WebApi\\Day1\\project\\Day1\\Day1\\Controllers\\TestController.cs",
+              "RelativeDocumentMoniker": "Day1\\Controllers\\TestController.cs",
+              "ToolTip": "E:\\ITI\\WebApi\\Day1\\project\\Day1\\Day1\\Controllers\\TestController.cs",
+              "RelativeToolTip": "Day1\\Controllers\\TestController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T21:10:26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\ITI\\WebApi\\Day1\\project\\Day1\\Day1\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Day1\\Properties\\launchSettings.json",
+              "ToolTip": "E:\\ITI\\WebApi\\Day1\\project\\Day1\\Day1\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Day1\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-14T21:08:58.861Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
